@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">Ledger Ch4</string>
+    <string name="nav_study">Study</string>
+    <string name="nav_worksheet">Worksheet</string>
+    <string name="nav_practice">Practice</string>
+    <string name="nav_notes">Notes</string>
+    <string name="content_desc_back">Navigate back</string>
+    <string name="content_desc_search">Search</string>
+    <string name="content_desc_clear_search">Clear search</string>
+    <string name="content_desc_bookmark">Bookmark</string>
+    <string name="content_desc_remove_bookmark">Remove bookmark</string>
+    <string name="content_desc_share_notes">Share lecture notes</string>
+    <string name="content_desc_mark_complete">Mark part complete</string>
+    <string name="content_desc_mark_incomplete">Mark part incomplete</string>
+    <string name="content_desc_reset_progress">Reset progress</string>
+    <string name="content_desc_expand">Expand</string>
+    <string name="content_desc_collapse">Collapse</string>
+    <string name="content_desc_rotate_hint">Compact view toggle</string>
+    <string name="content_desc_clear_note">Clear note</string>
+    <string name="content_desc_check_item">Toggle checked</string>
+</resources>

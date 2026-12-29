@@ -1,0 +1,6 @@
+{
+  "name": "Ledger Ch4",
+  "description": "Interactive study companion for Accounting Chapter 4: Completing the Accounting Cycle, with Mina's full 10-column worksheet, statements, closing entries, T-accounts, self-test, drills, and class lecture sheet.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
